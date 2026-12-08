@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>كراجي - سياسة الخصوصية وشروط الاستخدام | Karaji SA - Privacy &amp; Terms</title>
+  <meta name="description" content="سياسة الخصوصية وشروط الاستخدام الرسمية لتطبيق كراجي (Karaji SA) - Privacy Policy and Terms of Use for Karaji SA." />
+  <meta name="theme-color" content="#0B0F19" />
+  <style>
+    :root {
+      --bg: #0B0F19;
+      --card: #131A2A;
+      --card-elevated: #182136;
+      --primary: #1D63FF;
+      --primary-hover: #3575FF;
+      --primary-soft: rgba(29, 99, 255, 0.14);
+      --border: rgba(255, 255, 255, 0.08);
+      --border-strong: rgba(29, 99, 255, 0.35);
+      --text: #F3F6FC;
+      --text-muted: #9BA6BD;
+      --text-soft: #CBD5E1;
+      --danger-soft: rgba(239, 68, 68, 0.12);
+      --danger-border: rgba(239, 68, 68, 0.3);
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --success-border: rgba(16, 185, 129, 0.3);
+      --radius: 16px;
+      --radius-sm: 10px;
+      --shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 88px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "IBM Plex Sans Arabic", "Cairo", Tahoma, Arial, sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 15% 0%, rgba(29, 99, 255, 0.14), transparent 38%),
+        radial-gradient(circle at 85% 12%, rgba(29, 99, 255, 0.08), transparent 32%),
+        var(--bg);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    a {
+      color: #6EA0FF;
+      text-decoration: none;
+      transition: color 0.2s ease, opacity 0.2s ease;
+    }
+
+    a:hover {
+      color: #96BAFF;
+      text-decoration: underline;
+    }
+
+    /* Language visibility */
+    html[lang="ar"] .lang-en {
+      display: none !important;
+    }
+
+    html[lang="en"] .lang-ar {
+      display: none !important;
+    }
+
+    /* Header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      background: rgba(11, 15, 25, 0.84);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none !important;
+    }
+
+    .brand-logo-wrap {
+      height: 40px;
+      padding: 6px 12px;
+      border-radius: 12px;
+      background: rgba(29, 99, 255, 0.1);
+      border: 1px solid var(--border-strong);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-logo {
+      height: 24px;
+      width: auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.25;
+    }
+
+    .brand-name {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .brand-sub {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--card);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .nav-link {
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-decoration: none !important;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      background: var(--primary-soft);
+      color: #FFFFFF;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1px solid var(--border-strong);
+      background: var(--primary);
+      color: #FFFFFF;
+      padding: 8px 14px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      font-weight: 600;
+      font-family: inherit;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .lang-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    .lang-btn:active {
+      transform: scale(0.98);
+    }
+
+    /* Main Layout */
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+      flex: 1;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(180deg, var(--card-elevated) 0%, var(--card) 100%);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      margin-bottom: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      border: 1px solid var(--border-strong);
+      color: #8DB4FF;
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-size: clamp(24px, 4vw, 32px);
+      font-weight: 800;
+      line-height: 1.35;
+      margin-bottom: 10px;
+      color: #FFFFFF;
+    }
+
+    .hero p {
+      color: var(--text-soft);
+      font-size: 15.5px;
+      max-width: 72ch;
+    }
+
+    .hero-meta {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--text-muted);
+    }
+
+    .quick-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid var(--border);
+      color: var(--text-soft);
+      font-size: 13px;
+      font-weight: 500;
+      text-decoration: none !important;
+    }
+
+    .pill:hover {
+      border-color: var(--border-strong);
+      background: var(--primary-soft);
+      color: #FFFFFF;
+    }
+
+    /* Document Sections */
+    .doc-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 24px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      background: var(--primary-soft);
+      border: 1px solid var(--border-strong);
+      color: #6EA0FF;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .section-header h2 {
+      font-size: 22px;
+      font-weight: 800;
+      color: #FFFFFF;
+      line-height: 1.3;
+    }
+
+    .section-header span {
+      display: block;
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .article-block {
+      margin-bottom: 22px;
+    }
+
+    .article-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .article-block h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .article-block h3::before {
+      content: "";
+      width: 4px;
+      height: 18px;
+      border-radius: 4px;
+      background: var(--primary);
+      display: inline-block;
+      flex-shrink: 0;
+    }
+
+    .article-block p {
+      color: var(--text-soft);
+      font-size: 15px;
+      margin-bottom: 10px;
+    }
+
+    .article-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .article-block ul {
+      list-style: none;
+      display: grid;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .article-block li {
+      position: relative;
+      padding-inline-start: 20px;
+      color: var(--text-soft);
+      font-size: 14.8px;
+    }
+
+    .article-block li::before {
+      content: "•";
+      position: absolute;
+      inset-inline-start: 4px;
+      color: var(--primary);
+      font-weight: 900;
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .callout {
+      margin-top: 12px;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--primary-soft);
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+      font-size: 14.5px;
+    }
+
+    .callout.warning {
+      background: var(--danger-soft);
+      border-color: var(--danger-border);
+    }
+
+    .callout.success {
+      background: var(--success-soft);
+      border-color: var(--success-border);
+    }
+
+    .callout strong {
+      color: #FFFFFF;
+    }
+
+    .code-path {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid var(--border);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      color: #FFFFFF;
+    }
+
+    /* Contact Card */
+    .contact-card {
+      background: linear-gradient(135deg, rgba(29, 99, 255, 0.16), rgba(19, 26, 42, 0.95));
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .contact-card h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #FFFFFF;
+      margin-bottom: 4px;
+    }
+
+    .contact-card p {
+      font-size: 14.5px;
+      color: var(--text-soft);
+    }
+
+    .contact-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary);
+      color: #FFFFFF !important;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 14.5px;
+      text-decoration: none !important;
+      transition: background 0.2s ease;
+    }
+
+    .contact-btn:hover {
+      background: var(--primary-hover);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 22px 20px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 13.5px;
+    }
+
+    @media (max-width: 640px) {
+      .header-inner {
+        padding: 12px 16px;
+      }
+
+      .header-actions {
+        width: 100%;
+        justify-content: space-between;
+      }
+
+      .container {
+        padding: 20px 14px 48px;
+      }
+
+      .hero,
+      .doc-section,
+      .contact-card {
+        padding: 20px 16px;
+      }
+
+      .nav-link {
+        padding: 6px 10px;
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#top" class="brand">
+        <div class="brand-logo-wrap"><img class="brand-logo" src="data:image/png;base64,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" alt="Karaji SA" /></div>
+        <div class="brand-text">
+          <span class="brand-name">
+            <span class="lang-ar">كراجي - Karaji SA</span>
+            <span class="lang-en">Karaji SA</span>
+          </span>
+          <span class="brand-sub">
+            <span class="lang-ar">الوثائق القانونية الرسمية</span>
+            <span class="lang-en">Official Legal Documents</span>
+          </span>
+        </div>
+      </a>
+
+      <div class="header-actions">
+        <nav class="nav-links" aria-label="Legal navigation">
+          <a href="#privacy" class="nav-link" data-nav="privacy">
+            <span class="lang-ar">سياسة الخصوصية</span>
+            <span class="lang-en">Privacy Policy</span>
+          </a>
+          <a href="#terms" class="nav-link" data-nav="terms">
+            <span class="lang-ar">شروط الاستخدام</span>
+            <span class="lang-en">Terms of Use</span>
+          </a>
+        </nav>
+
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch language">
+          <span class="lang-ar">English</span>
+          <span class="lang-en">العربية</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="badge">
+        <span class="lang-ar">المملكة العربية السعودية • التطبيق الرسمي</span>
+        <span class="lang-en">Kingdom of Saudi Arabia • Official App</span>
+      </div>
+      <h1>
+        <span class="lang-ar">سياسة الخصوصية وشروط الاستخدام لتطبيق كراجي (Karaji SA)</span>
+        <span class="lang-en">Privacy Policy &amp; Terms of Use for Karaji SA</span>
+      </h1>
+      <p>
+        <span class="lang-ar">
+          تطبيق <strong>كراجي (Karaji SA)</strong> هو منصة متكاملة لإدارة صيانة المركبات، وتصفح دليل الخدمات والورش، والتواصل ضمن مجتمع ملاك السيارات في المملكة العربية السعودية. تلتزم إدارة كراجي بحماية خصوصية بياناتك وشفافية شروط استخدام المنصة.
+        </span>
+        <span class="lang-en">
+          <strong>Karaji SA</strong> is a comprehensive platform for managing vehicle maintenance, browsing the services and workshops directory, and engaging with the car owners community in the Kingdom of Saudi Arabia. We are committed to protecting your privacy and maintaining transparent terms of use.
+        </span>
+      </p>
+
+      <div class="hero-meta">
+        <div>
+          <span class="lang-ar">آخر تحديث: ديسمبر 2026</span>
+          <span class="lang-en">Last Updated: December 2026</span>
+        </div>
+        <div class="quick-pills">
+          <a href="#privacy" class="pill">
+            <span class="lang-ar">سياسة الخصوصية</span>
+            <span class="lang-en">Privacy Policy</span>
+          </a>
+          <a href="#account-deletion" class="pill">
+            <span class="lang-ar">حذف الحساب والبيانات</span>
+            <span class="lang-en">Account Deletion</span>
+          </a>
+          <a href="#terms" class="pill">
+            <span class="lang-ar">شروط الاستخدام</span>
+            <span class="lang-en">Terms of Use</span>
+          </a>
+          <a href="#contact" class="pill">
+            <span class="lang-ar">التواصل الرسمي</span>
+            <span class="lang-en">Contact Us</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Policy -->
+    <section id="privacy" class="doc-section" aria-labelledby="privacy-title">
+      <div class="section-header">
+        <div class="section-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <div>
+          <h2 id="privacy-title">
+            <span class="lang-ar">سياسة الخصوصية (Privacy Policy)</span>
+            <span class="lang-en">Privacy Policy</span>
+          </h2>
+          <span>
+            <span class="lang-ar">كيف نجمع بياناتك ونستخدمها ونحميها في تطبيق كراجي</span>
+            <span class="lang-en">How we collect, use, store, and protect your information</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="article-block">
+        <h3>
+          <span class="lang-ar">1. التعريف بالتطبيق ونطاق السياسة</span>
+          <span class="lang-en">1. Application Overview &amp; Scope</span>
+        </h3>
+        <p>
+          <span class="lang-ar">
+            تنطبق سياسة الخصوصية هذه على تطبيق الجوال <strong>كراجي (Karaji SA)</strong> والخدمات المرتبطة به، والمصمم لمساعدة المستخدمين في المملكة العربية السعودية على تتبع صيانة مركباتهم، واكتشاف الورش ومراكز الخدمة، والمشاركة في مجتمع ملاك السيارات.
+          </span>
+          <span class="lang-en">
+            This Privacy Policy applies to the <strong>Karaji SA</strong> mobile application and related services, designed to help users in the Kingdom of Saudi Arabia track vehicle maintenance, discover workshops and service centers, and participate in the car owners community.
+          </span>
+        </p>
+      </div>
+
+      <div class="article-block">
+        <h3>
+          <span class="lang-ar">2. البيانات التي نجمعها</span>
+          <span class="lang-en">2. Data We Collect</span>
+        </h3>
+        <p>
+          <span class="lang-ar">نجمع فقط البيانات اللازمة لتشغيل ميزات التطبيق وتقديم تجربة موثوقة للمستخدم:</span>
+          <span class="lang-en">We collect only the data necessary to operate app features and deliver a reliable user experience:</span>
+        </p>
+        <ul>
+          <li>
+            <span class="lang-ar"><strong>معلومات الحساب:</strong> البريد الإلكتروني وبيانات المصادقة الأساسية عند التسجيل المباشر أو عند تسجيل الدخول عبر حساب Apple أو Google (مثل الاسم المعروض ومعرّف الحساب).</span>
+            <span class="lang-en"><strong>Account Information:</strong> Email address and basic authentication identifiers when registering directly or signing in via Apple or Google (such as display name and account ID).</span>
+          </li>
+          <li>
+            <span class="lang-ar"><strong>بيانات المركبة وسجلات الصيانة:</strong> تفاصيل المركبات التي تضيفها (مثل الطراز، السنة، قراءة العداد)، وسجلات الصيانة الدورية، وصور الفواتير أو الإيصالات التي ترفعها اختيارياً لحفظها في ملفك.</span>
+            <span class="lang-en"><strong>Vehicle &amp; Maintenance Records:</strong> Vehicle details you add (such as make, model, year, odometer reading), maintenance logs, and invoice/receipt images that you optionally upload for your personal records.</span>
+          </li>
+          <li>
+            <span class="lang-ar"><strong>المحتوى المجتمعي والتقييمات:</strong> المنشورات، التعليقات، الأسئلة، وتقييمات الورش والخدمات التي تختار نشرها بشكل عام داخل مجتمع كراجي.</span>
+            <span class="lang-en"><strong>Community Content &amp; Reviews:</strong> Posts, comments, questions, and workshop/service ratings that you choose to publish publicly within the Karaji community.</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="article-block">
+        <h3>
+          <span class="lang-ar">3. استخدام البيانات ومشاركتها والخدمات السحابية</span>
+          <span class="lang-en">3. Data Usage, Sharing &amp; Cloud Infrastructure</span>
+        </h3>
+        <p>
+          <span class="lang-ar">
+            تُستخدم بياناتك حصرياً لتشغيل ميزات التطبيق، ومزامنة سجلات مركباتك، وتوثيق حسابك، وعرض مساهماتك المجتمعية. <strong>نحن لا نبيع بياناتك الشخصية أو سجلاتك لأي طرف ثالث أو لأغراض إعلانية إطلاقاً.</strong>
+          </span>
+          <span class="lang-en">
+            Your data is used strictly to operate app features, sync your vehicle records, authenticate your account, and display your community contributions. <strong>We never sell your personal data or records to any third party or for advertising purposes.</strong>
+          </span>
+        </p>
+        <p>
+          <span class="lang-ar">
+            يعتمد تطبيق كراجي على خدمات <strong>Supabase</strong> لتوفير البنية التحتية السحابية (الاستضافة، قواعد البيانات، التخزين الآمن للملفات، والمصادقة). تتم معالجة البيانات وتخزينها وفق معايير أمان وتشفير حديثة أثناء النقل والتخزين، ولا تتم مشاركة بياناتك مع أي جهات خارجية إلا بالقدر اللازم لتشغيل هذه البنية التقنية أو عند وجود التزام قانوني نظامي.
+          </span>
+          <span class="lang-en">
+            Karaji SA uses <strong>Supabase</strong> services for cloud infrastructure (hosting, database, secure file storage, and authentication). Data is processed and stored using modern encryption standards in transit and at rest, and is not shared with external parties except as required to operate this technical infrastructure or comply with applicable legal obligations.
+          </span>
+        </p>
+      </div>
+
+      <div id="account-deletion" class="article-block">
+        <h3>
+          <span class="lang-ar">4. حذف الحساب والبيانات (Account Deletion)</span>
+          <span class="lang-en">4. Account &amp; Data Deletion</span>
+        </h3>
+        <p>
+          <span class="lang-ar">
+            نحترم حقك الكامل في التحكم ببياناتك. يمكنك حذف حسابك وجميع البيانات المرتبطة به نهائياً في أي وقت من داخل التطبيق أو عبر التواصل المباشر مع الدعم:
+          </span>
+          <span class="lang-en">
+            We respect your full control over your data. You can permanently delete your account and all associated data at any time from inside the app or by contacting support:
+          </span>
+        </p>
+        <div class="callout success">
+          <span class="lang-ar">
+            <strong>من داخل التطبيق:</strong> انتقل إلى <span class="code-path">الإعدادات &gt; حذف الحساب</span> واتبع خطوات التأكيد لحذف الحساب وسجلات الصيانة والفواتير والبيانات المرتبطة بشكل نهائي وفوري.<br />
+            <strong>عبر الدعم الفني:</strong> يمكنك أيضاً طلب حذف حسابك وبياناتك بمراسلتنا على البريد الرسمي: <a href="mailto:karajiapp.sa@gmail.com">karajiapp.sa@gmail.com</a>.
+          </span>
+          <span class="lang-en">
+            <strong>In-App Deletion:</strong> Go to <span class="code-path">Settings &gt; Delete Account</span> and confirm to permanently delete your account, maintenance logs, uploaded invoices, and associated data.<br />
+            <strong>Via Support:</strong> You may also request complete account and data deletion by emailing us at <a href="mailto:karajiapp.sa@gmail.com">karajiapp.sa@gmail.com</a>.
+          </span>
+        </div>
+      </div>
+
+      <div class="article-block">
+        <h3>
+          <span class="lang-ar">5. أمان البيانات والاحتفاظ بها</span>
+          <span class="lang-en">5. Data Security &amp; Retention</span>
+        </h3>
+        <p>
+          <span class="lang-ar">
+            نحتفظ ببياناتك طالما أن حسابك نشط لتتمكن من الوصول إلى سجل صيانة مركباتك في أي وقت. وعند حذف الحساب، يتم مسح البيانات الشخصية وسجلات المركبات والفواتير المرتبطة به بشكل نهائي من خوادمنا النشطة.
+          </span>
+          <span class="lang-en">
+            We retain your data for as long as your account remains active so you can access your vehicle maintenance history anytime. Upon account deletion, your personal data, vehicle records, and uploaded invoices are permanently removed from our active servers.
+          </span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Terms of Use -->
+    <section id="terms" class="doc-section" aria-labelledby="terms-title">
+      <div class="section-header">
+        <div class="section-icon" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+            <line x1="16" y1="13" x2="8" y2="13"/>
+            <line x1="16" y1="17" x2="8" y2="17"/>
+          </svg>
+        </div>
+        <div>
+          <h2 id="terms-title">
+            <span class="lang-ar">شروط الاستخدام (Terms of Use)</span>
+            <span class="lang-en">Terms of Use</span>
+          </h2>
+          <span>
+            <span class="lang-ar">الضوابط المنظمة لاستخدام تطبيق كراجي والمحتوى المجتمعي</span>
+            <span class="lang-en">Rules governing the use of Karaji SA and community content</span>
+          </span>
+        </div>
+      </div>
+
+      <div class="article-block">
+        <h3>
+          <span class="lang-ar">1. الموافقة على الشروط</span>
+          <span class="lang-en">1. Acceptance of Terms</span>
+        </h3>
+        <p>
+          <span class="lang-ar">
+            باستخدامك لتطبيق <strong>كراجي (Karaji SA)</strong> أو إنشاء حساب فيه، فإنك توافق على الالتزام بهذه الشروط والأحكام وبسياسة الخصوصية الموضحة أعلاه، وبالأنظمة المعمول بها في المملكة العربية السعودية.
+          </span>
+          <span class="lang-en">
+            By accessing or creating an account in <strong>Karaji SA</strong>, you agree to be bound by these Terms of Use, our Privacy Policy, and applicable laws and regulations in the Kingdom of Saudi Arabia.
+          </span>
+        </p>
+      </div>
+
+      <div class="article-block">
+        <h3>
+          <span class="lang-ar">2. شروط المحتوى العام وسلوك المستخدم (UGC)</span>
+          <span class="lang-en">2. User-Generated Content (UGC) &amp; Community Rules</span>
+        </h3>
+        <p>
+          <span class="lang-ar">
+            يتيح تطبيق كراجي نشر المنشورات والتقييمات والتعليقات لتبادل الخبرات بين ملاك السيارات. للحفاظ على مجتمع آمن ومحترم، يُحظر تماماً نشر أو مشاركة أي محتوى يتضمن:
+          </span>
+          <span class="lang-en">
+            Karaji SA allows users to publish posts, reviews, and comments to share automotive experiences. To maintain a safe and respectful community, you must not post or share any content that involves:
+          </span>
+        </p>
+        <ul>
+          <li>
+            <span class="lang-ar">الإساءة، القذف، التشهير، أو استخدام ألفاظ مسيئة أو خطاب كراهية تجاه الأفراد أو الورش ومراكز الصيانة.</span>
+            <span class="lang-en">Abuse, harassment, defamation, profanity, or hate speech directed at individuals, workshops, or service centers.</span>
+          </li>
+          <li>
+            <span class="lang-ar">الاحتيال، التضليل المتعمد، التقييمات الوهمية، أو الترويج لخدمات ومنتجات مخالفة أو غير مرخصة.</span>
+            <span class="lang-en">Fraud, intentional misinformation, fake reviews, or promotion of illegal or unauthorized services and products.</span>
+          </li>
+          <li>
+            <span class="lang-ar">انتهاك حقوق الملكية الفكرية أو حقوق النشر أو العلامات التجارية أو خصوصية الآخرين.</span>
+            <span class="lang-en">Infringement of intellectual property rights, copyrights, trademarks, or the privacy of others.</span>
+          </li>
+        </ul>
+        <div class="callout">
+          <span class="lang-ar">
+            <strong>الرقابة وأدوات الحماية داخل التطبيق:</strong> تحتفظ إدارة كراجي بالحق الكامل في إخفاء أو إزالة أي محتوى مخالف، أو تقييد وحظر الحسابات المسيئة دون إشعار مسبق. كما يوفر التطبيق أدوات مدمجة تتيح للمستخدمين <strong>الإبلاغ (Report)</strong> عن المحتوى أو الحسابات المخالفة و<strong>حظر (Block)</strong> المستخدمين المسيئين مباشرة.
+          </span>
+          <span class="lang-en">
+            <strong>Moderation &amp; Safety Tools:</strong> Karaji administration reserves the right to hide or remove violating content and suspend or ban abusive accounts without prior notice. The app also provides built-in tools allowing users to <strong>Report</strong> violating content or accounts and <strong>Block</strong> abusive users directly.
+          </span>
+        </div>
+      </div>
+
+      <div class="article-block">
+        <h3>
+          <span class="lang-ar">3. إخلاء المسؤولية</span>
+          <span class="lang-en">3. Disclaimer of Liability</span>
+        </h3>
+        <div class="callout warning">
+          <span class="lang-ar">
+            <strong>منصة تقنية فقط:</strong> تطبيق <strong>كراجي (Karaji SA)</strong> هو منصة تقنية لتنظيم بيانات الصيانة وتبادل التجارب واستعراض دليل الورش والخدمات، ولا يُعد طرفاً في أي اتفاق أو معاملة تجارية. لا يتحمل تطبيق كراجي أو القائمون عليه أي مسؤولية قانونية أو مالية عن التعاملات المباشرة مع الورش ومراكز الصيانة، أو عن جودة الخدمات المقدمة فيها، أو دقة التقييمات والتجارب المنشورة من قِبل المستخدمين.
+          </span>
+          <span class="lang-en">
+            <strong>Technical Platform Only:</strong> <strong>Karaji SA</strong> is a technical platform for organizing maintenance records, sharing experiences, and browsing a directory of workshops and services. Karaji is not a party to any commercial agreement or transaction and assumes no legal or financial liability for direct dealings with workshops and maintenance centers, the quality of services provided by them, or the accuracy of user-submitted reviews and experiences.
+          </span>
+        </div>
+      </div>
+
+      <div class="article-block">
+        <h3>
+          <span class="lang-ar">4. الملكية الفكرية والتعديلات</span>
+          <span class="lang-en">4. Intellectual Property &amp; Updates</span>
+        </h3>
+        <p>
+          <span class="lang-ar">
+            جميع الحقوق المتعلقة بتصميم تطبيق كراجي، وشعاره، وبرمجياته مملوكة لإدارة كراجي. قد نقوم بتحديث سياسة الخصوصية أو شروط الاستخدام من وقت لآخر، وسيتم نشر النسخة المحدثة على هذه الصفحة مع تحديث تاريخ السريان.
+          </span>
+          <span class="lang-en">
+            All rights related to the Karaji SA app design, branding, and software belong to Karaji management. We may update this Privacy Policy or Terms of Use from time to time; the updated version will be published on this page with a revised effective date.
+          </span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact-card" aria-labelledby="contact-title">
+      <div>
+        <h3 id="contact-title">
+          <span class="lang-ar">التواصل الرسمي والدعم</span>
+          <span class="lang-en">Official Contact &amp; Support</span>
+        </h3>
+        <p>
+          <span class="lang-ar">للاستفسارات القانونية، طلبات الخصوصية، أو دعم حذف الحساب، تواصل معنا عبر البريد الإلكتروني الرسمي:</span>
+          <span class="lang-en">For legal inquiries, privacy requests, or account deletion support, contact us via our official email:</span>
+        </p>
+      </div>
+      <a class="contact-btn" href="mailto:karajiapp.sa@gmail.com">
+        <span>karajiapp.sa@gmail.com</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span class="lang-ar">© 2026 تطبيق كراجي (Karaji SA). جميع الحقوق محفوظة.</span>
+    <span class="lang-en">© 2026 Karaji SA. All rights reserved.</span>
+  </footer>
+
+  <script>
+    (function () {
+      var html = document.documentElement;
+      var toggleBtn = document.getElementById("langToggle");
+      var navLinks = document.querySelectorAll(".nav-link");
+
+      function applyLanguage(lang) {
+        var isEn = lang === "en";
+        html.setAttribute("lang", isEn ? "en" : "ar");
+        html.setAttribute("dir", isEn ? "ltr" : "rtl");
+        try {
+          localStorage.setItem("karaji_legal_lang", isEn ? "en" : "ar");
+        } catch (e) {}
+      }
+
+      function initLanguage() {
+        var params = new URLSearchParams(window.location.search);
+        var queryLang = params.get("lang");
+        if (queryLang === "en" || queryLang === "ar") {
+          applyLanguage(queryLang);
+          return;
+        }
+        try {
+          var saved = localStorage.getItem("karaji_legal_lang");
+          if (saved === "en" || saved === "ar") {
+            applyLanguage(saved);
+            return;
+          }
+        } catch (e) {}
+        applyLanguage("ar");
+      }
+
+      function updateActiveNav() {
+        var hash = window.location.hash;
+        var activeKey = hash === "#terms" ? "terms" : "privacy";
+        navLinks.forEach(function (link) {
+          if (link.getAttribute("data-nav") === activeKey) {
+            link.classList.add("active");
+          } else {
+            link.classList.remove("active");
+          }
+        });
+      }
+
+      if (toggleBtn) {
+        toggleBtn.addEventListener("click", function () {
+          var current = html.getAttribute("lang") === "en" ? "en" : "ar";
+          applyLanguage(current === "ar" ? "en" : "ar");
+        });
+      }
+
+      window.addEventListener("hashchange", updateActiveNav);
+      initLanguage();
+      updateActiveNav();
+    })();
+  </script>
+</body>
+</html>
